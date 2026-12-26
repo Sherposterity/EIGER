@@ -5,7 +5,7 @@
 
 import { KICKSTARTER_ON_SITE } from './kickstarterStats.js';
 
-export const ROUTE_PATHS = ['/', '/mission', '/about', '/pricing', '/mountains', '/mountains/*', '/disclosure', '/verification', '/giveaway', '/giveaway/rules', ...(KICKSTARTER_ON_SITE ? ['/kickstarter'] : []), '/request', '/review', '/review/m/:trailId', '/review/admin', '/review/apply'];
+export const ROUTE_PATHS = ['/', '/mission', '/about', '/pricing', '/mountains', '/mountains/*', '/disclosure', '/verification', '/giveaway', '/giveaway/rules', ...(KICKSTARTER_ON_SITE ? ['/kickstarter'] : []), '/request', '/review', '/review/m/:trailId', '/review/products', '/review/admin', '/review/apply'];
 
 // TODO(mission merge): the Mission and About pages are being merged. Until the
 // merge lands both pages render at their own paths. Flip this to true when it
