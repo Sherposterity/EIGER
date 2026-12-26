@@ -34,6 +34,7 @@ const ReviewShell = lazy(() => import('./pages/review/ReviewShell'));
 const ReviewBoard = lazy(() => import('./pages/review/ReviewBoard'));
 const ReviewMountain = lazy(() => import('./pages/review/ReviewMountain'));
 const ReviewAdmin = lazy(() => import('./pages/review/ReviewAdmin'));
+const ReviewProducts = lazy(() => import('./pages/review/ReviewProducts'));
 const ReviewApply = lazy(() => import('./pages/review/ReviewApply'));
 
 // Client-side navigation keeps the previous scroll position; every route change
@@ -154,6 +155,7 @@ function App() {
         <Route path="/review" element={<ReviewShell />}>
           <Route index element={<ReviewBoard />} />
           <Route path="m/:trailId" element={<ReviewMountain />} />
+          <Route path="products" element={<ReviewProducts />} />
           <Route path="admin" element={<ReviewAdmin />} />
           <Route path="apply" element={<ReviewApply />} />
         </Route>

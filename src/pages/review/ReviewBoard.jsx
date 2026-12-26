@@ -5,6 +5,7 @@ import RequireReviewer from './ReviewGate';
 import { claimMountain, reviewBoard, shortDate } from '@/lib/reviewApi';
 import { canClaim, priorReviewers, reviewedByMe, reviewerCount, reviewerCountLabel } from '@/lib/reviewBoard';
 import ReviewerConsent from './ReviewerConsent';
+import { ProductReviewCard } from './ReviewProducts';
 import { EYEBROW, STATE_LABEL, btnGhost, btnPrimary, btnQuiet, field, focusRing, surface } from './reviewStyles';
 
 // The board: every catalog mountain with its review state and how many
@@ -156,6 +157,8 @@ function Board({ me, signOut, toast, updateMe }) {
           </Link>
         </section>
       ) : null}
+
+      <ProductReviewCard />
 
       <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="relative sm:w-72">

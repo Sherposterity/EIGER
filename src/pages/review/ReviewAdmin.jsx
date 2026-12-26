@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import RequireReviewer from './ReviewGate';
 import FeedbackInbox from './ReviewFeedback';
+import ProductAnswers from './ReviewProductAnswers';
 import { reviewerCount } from '@/lib/reviewBoard';
 import { fromTable, gaps, reviewBoard, rpc, sendReviewerWelcome, shortDate, shortDateTime, welcomeOutcome } from '@/lib/reviewApi';
 import { ROLE_LABEL, SUGGESTION_STATUSES, SUGGESTION_STATUS_LABEL, byReview, specLine } from '@/lib/reviewGaps';
@@ -16,6 +17,7 @@ const TABS = [
   ['reviewers', 'Reviewers'],
   ['board', 'Board'],
   ['submitted', 'Submitted'],
+  ['products', 'Products'],
   ['lessons', 'Lessons'],
   ['disputes', 'Disputes'],
   ['feedback', 'Feedback'],
@@ -572,7 +574,7 @@ function Disputes({ toast }) {
 
 function Admin({ toast, signOut }) {
   const [tab, setTab] = useState('applications');
-  const Panel = { applications: Applications, reviewers: Reviewers, board: AdminBoard, submitted: Submitted, lessons: Lessons, disputes: Disputes, feedback: FeedbackInbox }[tab];
+  const Panel = { applications: Applications, reviewers: Reviewers, board: AdminBoard, submitted: Submitted, products: ProductAnswers, lessons: Lessons, disputes: Disputes, feedback: FeedbackInbox }[tab];
   return (
     <main className="mx-auto max-w-5xl px-4 pb-24 pt-8 sm:px-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
